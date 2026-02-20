@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		960BF4522F48DC5F0058C942 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 960BF4382F48DC5B0058C942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 960BF43F2F48DC5B0058C942;
+			remoteInfo = Veeha;
+		};
+		960BF45C2F48DC5F0058C942 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 960BF4382F48DC5B0058C942 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 960BF43F2F48DC5B0058C942;
+			remoteInfo = Veeha;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		960BF4402F48DC5B0058C942 /* Veeha.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Veeha.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		960BF4512F48DC5F0058C942 /* VeehaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VeehaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		960BF45B2F48DC5F0058C942 /* VeehaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VeehaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		960BF4422F48DC5B0058C942 /* Veeha */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Veeha;
+			sourceTree = "<group>";
+		};
+		960BF4542F48DC5F0058C942 /* VeehaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VeehaTests;
+			sourceTree = "<group>";
+		};
+		960BF45E2F48DC5F0058C942 /* VeehaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VeehaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		960BF43D2F48DC5B0058C942 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF44E2F48DC5F0058C942 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF4582F48DC5F0058C942 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		960BF4372F48DC5B0058C942 = {
+			isa = PBXGroup;
+			children = (
+				960BF4422F48DC5B0058C942 /* Veeha */,
+				960BF4542F48DC5F0058C942 /* VeehaTests */,
+				960BF45E2F48DC5F0058C942 /* VeehaUITests */,
+				960BF4412F48DC5B0058C942 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		960BF4412F48DC5B0058C942 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				960BF4402F48DC5B0058C942 /* Veeha.app */,
+				960BF4512F48DC5F0058C942 /* VeehaTests.xctest */,
+				960BF45B2F48DC5F0058C942 /* VeehaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		960BF43F2F48DC5B0058C942 /* Veeha */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 960BF4652F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "Veeha" */;
+			buildPhases = (
+				960BF43C2F48DC5B0058C942 /* Sources */,
+				960BF43D2F48DC5B0058C942 /* Frameworks */,
+				960BF43E2F48DC5B0058C942 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				960BF4422F48DC5B0058C942 /* Veeha */,
+			);
+			name = Veeha;
+			packageProductDependencies = (
+			);
+			productName = Veeha;
+			productReference = 960BF4402F48DC5B0058C942 /* Veeha.app */;
+			productType = "com.apple.product-type.application";
+		};
+		960BF4502F48DC5F0058C942 /* VeehaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 960BF4682F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "VeehaTests" */;
+			buildPhases = (
+				960BF44D2F48DC5F0058C942 /* Sources */,
+				960BF44E2F48DC5F0058C942 /* Frameworks */,
+				960BF44F2F48DC5F0058C942 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				960BF4532F48DC5F0058C942 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				960BF4542F48DC5F0058C942 /* VeehaTests */,
+			);
+			name = VeehaTests;
+			packageProductDependencies = (
+			);
+			productName = VeehaTests;
+			productReference = 960BF4512F48DC5F0058C942 /* VeehaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		960BF45A2F48DC5F0058C942 /* VeehaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 960BF46B2F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "VeehaUITests" */;
+			buildPhases = (
+				960BF4572F48DC5F0058C942 /* Sources */,
+				960BF4582F48DC5F0058C942 /* Frameworks */,
+				960BF4592F48DC5F0058C942 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				960BF45D2F48DC5F0058C942 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				960BF45E2F48DC5F0058C942 /* VeehaUITests */,
+			);
+			name = VeehaUITests;
+			packageProductDependencies = (
+			);
+			productName = VeehaUITests;
+			productReference = 960BF45B2F48DC5F0058C942 /* VeehaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		960BF4382F48DC5B0058C942 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					960BF43F2F48DC5B0058C942 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					960BF4502F48DC5F0058C942 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 960BF43F2F48DC5B0058C942;
+					};
+					960BF45A2F48DC5F0058C942 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 960BF43F2F48DC5B0058C942;
+					};
+				};
+			};
+			buildConfigurationList = 960BF43B2F48DC5B0058C942 /* Build configuration list for PBXProject "Veeha" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 960BF4372F48DC5B0058C942;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 960BF4412F48DC5B0058C942 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				960BF43F2F48DC5B0058C942 /* Veeha */,
+				960BF4502F48DC5F0058C942 /* VeehaTests */,
+				960BF45A2F48DC5F0058C942 /* VeehaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		960BF43E2F48DC5B0058C942 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF44F2F48DC5F0058C942 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF4592F48DC5F0058C942 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		960BF43C2F48DC5B0058C942 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF44D2F48DC5F0058C942 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		960BF4572F48DC5F0058C942 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		960BF4532F48DC5F0058C942 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 960BF43F2F48DC5B0058C942 /* Veeha */;
+			targetProxy = 960BF4522F48DC5F0058C942 /* PBXContainerItemProxy */;
+		};
+		960BF45D2F48DC5F0058C942 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 960BF43F2F48DC5B0058C942 /* Veeha */;
+			targetProxy = 960BF45C2F48DC5F0058C942 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		960BF4632F48DC5F0058C942 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		960BF4642F48DC5F0058C942 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		960BF4662F48DC5F0058C942 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Veeha/Veeha.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Veeha/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.Veeha;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		960BF4672F48DC5F0058C942 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Veeha/Veeha.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Veeha/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.Veeha;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		960BF4692F48DC5F0058C942 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.VeehaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Veeha.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Veeha";
+			};
+			name = Debug;
+		};
+		960BF46A2F48DC5F0058C942 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.VeehaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Veeha.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Veeha";
+			};
+			name = Release;
+		};
+		960BF46C2F48DC5F0058C942 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.VeehaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Veeha;
+			};
+			name = Debug;
+		};
+		960BF46D2F48DC5F0058C942 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = a.VeehaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Veeha;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		960BF43B2F48DC5B0058C942 /* Build configuration list for PBXProject "Veeha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				960BF4632F48DC5F0058C942 /* Debug */,
+				960BF4642F48DC5F0058C942 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		960BF4652F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "Veeha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				960BF4662F48DC5F0058C942 /* Debug */,
+				960BF4672F48DC5F0058C942 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		960BF4682F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "VeehaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				960BF4692F48DC5F0058C942 /* Debug */,
+				960BF46A2F48DC5F0058C942 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		960BF46B2F48DC5F0058C942 /* Build configuration list for PBXNativeTarget "VeehaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				960BF46C2F48DC5F0058C942 /* Debug */,
+				960BF46D2F48DC5F0058C942 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 960BF4382F48DC5B0058C942 /* Project object */;
+}
